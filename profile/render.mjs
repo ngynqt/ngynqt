@@ -84,6 +84,7 @@ async function loadAvatarGrid(avatarPath) {
   const { data } = await sharp(absPath)
     .resize(40, 40, { fit: "cover", position: "attention" })
     .grayscale()
+    .normalize()
     .raw()
     .toBuffer({ resolveWithObject: true });
 
@@ -93,11 +94,11 @@ async function loadAvatarGrid(avatarPath) {
     const row = [];
     for (let c = 0; c < 40; c++) {
       const lum = data[r * 40 + c]; // 0 = black, 255 = white
-      if (lum > 236) {
+      if (lum > 225) {
         row.push(-1);
       } else {
-        // Map 0..236 to 6..0 (darker = higher index in light mode)
-        const shade = Math.min(6, Math.max(0, Math.floor(((236 - lum) / 236) * 7)));
+        // Map 0..225 to 6..0 (darker = higher index in light mode)
+        const shade = Math.min(6, Math.max(0, Math.floor(((225 - lum) / 225) * 7)));
         row.push(shade);
       }
     }
