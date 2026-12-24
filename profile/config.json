@@ -1,0 +1,103 @@
+{
+  "username": "ngynqt",
+  "shortName": "Gon",
+  "role": "Freelancer",
+  "location": "Hồ Chí Minh",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "Building animated SVG GitHub profile cards",
+      "date": "today"
+    },
+    {
+      "message": "Exploring AI workflows & Astro/TypeScript",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped Flowboard-PL & News_tool",
+      "date": "last month"
+    },
+    {
+      "message": "Started coding & shipping projects on GitHub",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python",
+    "React",
+    "PyTorch",
+    "NumPy",
+    "Pandas",
+    "Kafka",
+    "SQL",
+    "NoSQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Docker",
+    "Git",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "Flowboard-PL",
+      "url": "https://github.com/ngynqt/Flowboard-PL",
+      "description": "Visual workflow and automation tool built with Python.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["python", "automation", "workflow"]
+    },
+    {
+      "name": "fagon_web",
+      "url": "https://github.com/ngynqt/fagon_web",
+      "description": "Modern web experience crafted with Astro.",
+      "language": "Astro",
+      "languageColor": "#FF5A03",
+      "tags": ["astro", "web", "frontend"]
+    },
+    {
+      "name": "trustfin_web",
+      "url": "https://github.com/ngynqt/trustfin_web",
+      "description": "Type-safe financial web application in TypeScript.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["typescript", "webapp", "finance"]
+    },
+    {
+      "name": "News_tool",
+      "url": "https://github.com/ngynqt/News_tool",
+      "description": "Automated news aggregation and processing utility.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["python", "news", "cli"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@ngy.nqt",
+      "url": "https://instagram.com/ngy.nqt",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@ngynqt",
+      "url": "https://github.com/ngynqt",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/ngynqt",
+      "url": "https://linkedin.com/in/ngynqt",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "tg909205@gmail.com",
+      "url": "mailto:tg909205@gmail.com",
+      "icon": "mail"
+    }
+  ]
+}
